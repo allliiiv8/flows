@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; manifest-src 'self' blob: data:; worker-src 'self' blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Halala</title>
+<meta name="description" content="Personal finance from your bank messages. All data stays on your device.">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="light dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Halala">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" href="data:image/png;base64,{{ICON_PNG}}">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,{{ICON_SVG}}">
+<script>(function(){try{var t=localStorage.getItem('flousi-th');if(t!=='auto')document.documentElement.setAttribute('data-theme',t==='light'?'light':'dark');}catch(e){}})();</script>
+<style>
+{{CSS}}
+</style>
+</head>
+<body>
+<div id="app">
+  <header class="top"><div class="wrap top-in" id="topbar"></div></header>
+  <main class="wrap" id="view"></main>
+</div>
+<nav class="gbar" id="gbar" aria-label="Main navigation"></nav>
+<span class="gbadge" id="gbadge" hidden></span>
+<button class="fab" id="fab" data-act="fab" aria-label="Add" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+<div id="minibar" class="minibar" aria-hidden="true"></div>
+<div id="layer"></div>
+<input type="file" id="f-sync" class="sr" accept=".txt,text/plain" tabindex="-1" aria-hidden="true">
+<input type="file" id="f-icon" class="sr" accept="image/*" tabindex="-1" aria-hidden="true">
+<input type="file" id="f-backup" class="sr" accept=".json,application/json" tabindex="-1" aria-hidden="true">
+<script>
+{{PARSER}}
+</script>
+<script>
+{{BAR}}
+</script>
+<script>
+{{APP}}
+</script>
+</body>
+</html>
